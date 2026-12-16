@@ -33,7 +33,7 @@ I currently work as a Software Developer (FDE) at Kyndryl. My focus is applied A
 
 | Project | What it is |
 | --- | --- |
-| [LLM News Report Summariser](https://github.com/Anurag0207/LLM_News_Report_Summariser) | Research assistant with streaming chat across OpenAI, Gemini and OpenRouter (React, FastAPI) |
+| [LLM News Report Summariser](https://github.com/Anurag0207/LLM_News_Report_Summariser) | Multi-provider LLM research assistant with chat sessions and article extraction (React, FastAPI) |
 | [Real-time Emotion Detection](https://github.com/Anurag0207/Real-time-Emotion-Detection) | Facial emotion classification with TensorFlow, FastAPI and Streamlit |
 
 ## Tech I work with
