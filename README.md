@@ -1,6 +1,26 @@
-# Hi, I'm Anurag
+# Anurag Kumar
 
-I build applied AI systems: retrieval-augmented generation, multi-LLM pipelines and FastAPI backends. My current focus is using LLMs for incident analysis, where an answer is only useful if it can show its evidence.
+**AI engineer building RAG systems, LLM pipelines and the FastAPI backends that run them in production.**
+
+I currently work as a Software Developer (FDE) at Kyndryl. My focus is applied AI for real operations: incident analysis, financial document intelligence and developer tooling, where an answer is only useful if it can be checked.
+
+## Experience
+
+**Software Developer, FDE · Kyndryl** (June 2026 to present)
+- Operate ELK observability across 11 banking applications
+- Developing Python and XGBoost anomaly detection and forecasting pipelines
+
+**Software Engineer · Sypha AI** (January to June 2026)
+- Built asynchronous FastAPI middleware with Redis caching, doubling load capacity
+- Cut latency by 20% in the [Sypha VS Code extension](https://marketplace.visualstudio.com/items?itemName=Sypha.Sypha) and its middleware
+
+**Associate Analyst · Smartavya Analytica** (January to December 2025)
+- Engineered a multi-model financial RAG agent with 40% better extraction accuracy
+- Developed 20+ production FastAPI endpoints for AI workflows
+
+**Data Science Intern · Suryoday Small Finance Bank** (July to December 2024)
+- Deployed an RBI information chatbot serving 500+ daily users
+- Built OCR extraction pipelines for bank statements from 20+ banks, reaching 95% accuracy
 
 ## Featured project
 
@@ -13,16 +33,16 @@ I build applied AI systems: retrieval-augmented generation, multi-LLM pipelines 
 
 | Project | What it is |
 | --- | --- |
-| [LLM News Report Summariser](https://github.com/Anurag0207/LLM_News_Report_Summariser) | Multi-model research assistant (OpenAI, Gemini, OpenRouter) with RAG using LangChain and FAISS |
-| [Real-time Emotion Detection](https://github.com/Anurag0207/Real-time-Emotion-Detection) | Emotion detection system built with TensorFlow, FastAPI and Streamlit |
+| [LLM News Report Summariser](https://github.com/Anurag0207/LLM_News_Report_Summariser) | Research assistant with streaming chat across OpenAI, Gemini and OpenRouter (React, FastAPI) |
+| [Real-time Emotion Detection](https://github.com/Anurag0207/Real-time-Emotion-Detection) | Facial emotion classification with TensorFlow, FastAPI and Streamlit |
 
 ## Tech I work with
 
-**Languages:** Python, TypeScript, SQL
-**AI and data:** LangChain, FAISS, Ollama, TensorFlow
-**Backend and frontend:** FastAPI, React
-**Data stores and infra:** MongoDB, PostgreSQL, Redis, Docker
+**Generative AI:** RAG, LangChain, FAISS, GPT-4, Claude, Llama, Ollama
+**Machine learning:** TensorFlow, PyTorch, XGBoost, OpenCV, NLP, OCR
+**Backend and frontend:** Python, FastAPI, TypeScript, React
+**Data and infrastructure:** PostgreSQL, MongoDB, Redis, Elasticsearch, Docker, ELK
 
 ## Connect
 
-[LinkedIn](https://linkedin.com/in/anurag-kumar-890722134/) | [Portfolio](https://anuragkumar-portfolio.pages.dev)
+[Portfolio](https://anuragkumar-portfolio.pages.dev) · [LinkedIn](https://linkedin.com/in/anurag-kumar-890722134/)
